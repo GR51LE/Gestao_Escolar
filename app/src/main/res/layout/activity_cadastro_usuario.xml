@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:orientation="vertical"
+android:background="@color/bg">
+
+
+<!-- CABEÇALHO  -->
+<LinearLayout
+    android:id="@+id/barraSuperior"
+    android:layout_width="match_parent"
+    android:layout_height="80dp"
+    android:layout_alignParentTop="true"
+    android:layout_marginBottom="15dp"
+    android:background="@color/primary"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="8dp">
+
+    <ImageView
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:background="@android:color/transparent"
+        android:contentDescription="todo"
+        android:scaleType="fitCenter"
+        android:src="@drawable/logo"
+        android:layout_marginRight="10dp"
+        app:tint="#FFFFFF" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Painel do Administrador"
+        android:textColor="@color/white"
+        android:layout_marginRight="80dp"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="45dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="4dp"
+        android:gravity="center">
+
+        <ImageButton
+            android:id="@+id/btMenu"
+            android:src="@drawable/sair"
+            android:background="@android:color/transparent"
+            android:scaleType="fitCenter"
+            android:layout_width="28dp"
+            android:layout_height="28dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sair"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:layout_marginTop="4dp"
+            android:gravity="center" />
+    </LinearLayout>
+</LinearLayout>
+
+    <ScrollView
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@color/bg">
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            app:cardCornerRadius="18dp"
+            app:cardElevation="6dp"
+            xmlns:app="http://schemas.android.com/apk/res-auto">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Cadastrar Usuário"
+                    android:textColor="@color/text" android:textSize="22sp" android:textStyle="bold"
+                    android:layout_marginBottom="18dp"/>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Perfil" android:textColor="@color/text" android:textStyle="bold"/>
+                <Spinner android:id="@+id/spPerfil"
+                    android:layout_width="match_parent" android:layout_height="48dp"
+                    android:background="@drawable/bg_input" android:layout_marginTop="6dp"/>
+
+                <EditText android:id="@+id/etNome"
+                    android:layout_width="match_parent" android:layout_height="50dp"
+                    android:hint="Nome completo"
+                    android:background="@drawable/bg_input" android:paddingHorizontal="14dp"
+                    android:layout_marginTop="14dp"/>
+
+                <EditText android:id="@+id/etCPF"
+                    android:layout_width="match_parent" android:layout_height="50dp"
+                    android:hint="CPF (000.000.000-00)"
+                    android:background="@drawable/bg_input" android:paddingHorizontal="14dp"
+                    android:layout_marginTop="10dp"/>
+
+                <EditText android:id="@+id/etMatricula"
+                    android:layout_width="match_parent" android:layout_height="50dp"
+                    android:hint="Matrícula (apenas aluno)"
+                    android:background="@drawable/bg_input" android:paddingHorizontal="14dp"
+                    android:layout_marginTop="10dp"/>
+
+                <EditText android:id="@+id/etEmail"
+                    android:layout_width="match_parent" android:layout_height="50dp"
+                    android:hint="E-mail" android:inputType="textEmailAddress"
+                    android:background="@drawable/bg_input" android:paddingHorizontal="14dp"
+                    android:layout_marginTop="10dp"/>
+
+                <EditText android:id="@+id/etTelefone"
+                    android:layout_width="match_parent" android:layout_height="50dp"
+                    android:hint="Telefone" android:inputType="phone"
+                    android:background="@drawable/bg_input" android:paddingHorizontal="14dp"
+                    android:layout_marginTop="10dp"/>
+
+                <EditText android:id="@+id/etSenha"
+                    android:layout_width="match_parent" android:layout_height="50dp"
+                    android:hint="Senha" android:inputType="textPassword"
+                    android:background="@drawable/bg_input" android:paddingHorizontal="14dp"
+                    android:layout_marginTop="10dp"/>
+
+                <EditText android:id="@+id/etConfirmarSenha"
+                    android:layout_width="match_parent" android:layout_height="50dp"
+                    android:hint="Confirmar senha" android:inputType="textPassword"
+                    android:background="@drawable/bg_input" android:paddingHorizontal="14dp"
+                    android:layout_marginTop="10dp"/>
+
+                <Button android:id="@+id/btnSalvarUsuario"
+                    android:layout_width="match_parent" android:layout_height="52dp"
+                    android:text="Salvar" android:textColor="@color/white" android:textStyle="bold"
+                    android:background="@drawable/bg_button_primary"
+                    android:layout_marginTop="22dp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+    </ScrollView>
+
+<!-- Rodapé Admin  -->
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="@color/primary">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <!-- Visão Geral -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="4dp">
+
+            <ImageButton
+                android:id="@+id/btMenu"
+                android:src="@drawable/menu"
+                android:background="@android:color/transparent"
+                android:scaleType="fitCenter"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                tools:ignore="DuplicateIds" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Menu Principal"
+                android:textSize="10sp"
+                android:textColor="@color/white"
+                android:layout_marginTop="4dp"
+                android:gravity="center" />
+        </LinearLayout>
+
+        <!-- Usuários -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="4dp">
+
+            <ImageButton
+                android:id="@+id/btUsuarios"
+                android:src="@drawable/usuarios"
+                android:background="@android:color/transparent"
+                android:scaleType="fitCenter"
+                android:layout_width="30dp"
+                android:layout_height="30dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Usuários"
+                android:textSize="11sp"
+                android:textColor="@color/white"
+                android:layout_marginTop="4dp"
+                android:gravity="center" />
+        </LinearLayout>
+
+        <!-- Turmas -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="4dp">
+
+            <ImageButton
+                android:id="@+id/btTurma"
+                android:src="@drawable/turma"
+                android:background="@android:color/transparent"
+                android:scaleType="fitCenter"
+                android:layout_width="30dp"
+                android:layout_height="30dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Turmas"
+                android:textSize="11sp"
+                android:textColor="@color/white"
+                android:layout_marginTop="4dp"
+                android:gravity="center" />
+        </LinearLayout>
+
+        <!-- Disciplinas -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="4dp">
+
+            <ImageButton
+                android:id="@+id/btDisciplina"
+                android:src="@drawable/disciplina"
+                android:background="@android:color/transparent"
+                android:scaleType="fitCenter"
+                android:layout_width="30dp"
+                android:layout_height="30dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Disciplinas"
+                android:textSize="11sp"
+                android:textColor="@color/white"
+                android:layout_marginTop="4dp"
+                android:gravity="center" />
+        </LinearLayout>
+
+        <!-- Calendário -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="4dp">
+
+
+            <ImageButton
+                android:id="@+id/btCalendario"
+                android:src="@drawable/ic_calendario"
+                android:background="@android:color/transparent"
+                android:layout_width="30dp"
+                android:layout_height="30dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Calendário"
+                android:textSize="11sp"
+                android:textColor="@color/white"
+                android:layout_marginTop="4dp"
+                android:gravity="center" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>
+
+
+
+</LinearLayout>

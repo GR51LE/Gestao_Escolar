@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/bg">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:padding="14dp"
+        android:background="@color/primary"
+        android:gravity="center_vertical">
+        <View android:layout_width="40dp" android:layout_height="40dp"
+            android:background="@drawable/bg_logo_circle"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:layout_marginStart="10dp">
+            <TextView android:id="@+id/tvContato"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Contato" android:textColor="@color/white"
+                android:textSize="15sp" android:textStyle="bold"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Online" android:textColor="#E0E7FF" android:textSize="11sp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvMensagens"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:padding="12dp"/>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:padding="10dp"
+        android:background="@color/paper">
+        <ImageButton android:id="@+id/btnAnexar"
+            android:layout_width="44dp" android:layout_height="44dp"
+            android:background="@android:color/transparent"
+            android:src="@android:drawable/ic_menu_gallery"
+            android:contentDescription="Anexar"/>
+        <EditText android:id="@+id/etMensagem"
+            android:layout_width="0dp" android:layout_height="44dp"
+            android:layout_weight="1"
+            android:hint="Mensagem"
+            android:background="@drawable/bg_input" android:paddingHorizontal="14dp"
+            android:layout_marginHorizontal="8dp"/>
+        <ImageButton android:id="@+id/btnEnviar"
+            android:layout_width="44dp" android:layout_height="44dp"
+            android:background="@drawable/bg_logo_circle"
+            android:src="@android:drawable/ic_menu_send"
+            android:tint="@color/white"
+            android:contentDescription="Enviar"/>
+    </LinearLayout>
+</LinearLayout>

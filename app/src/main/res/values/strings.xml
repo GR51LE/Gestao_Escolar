@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Escola Pensar</string>
+    <string name="tagline">Sistema de Gestão Escolar</string>
+    <string name="login">Entrar</string>
+    <string name="forgot">Esqueci minha senha</string>
+    <string name="remember">Lembrar-me</string>
+    <string name="hint_ident">CPF ou Matrícula</string>
+    <string name="hint_senha">Senha</string>
+</resources>

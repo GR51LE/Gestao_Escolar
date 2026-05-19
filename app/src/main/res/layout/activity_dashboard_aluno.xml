@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg">
+
+
+    <!-- CABEÇALHO  -->
+    <LinearLayout
+        android:id="@+id/barraSuperior"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginBottom="15dp"
+        android:background="@color/primary"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="8dp">
+
+        <ImageView
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:background="@android:color/transparent"
+            android:contentDescription="todo"
+            android:scaleType="fitCenter"
+            android:src="@drawable/logo"
+            android:layout_marginRight="10dp"
+            app:tint="#FFFFFF" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Painel do Aluno"
+            android:textColor="@color/white"
+            android:layout_marginRight="140dp"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="45dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="4dp"
+            android:gravity="center">
+
+            <ImageButton
+                android:id="@+id/btMenu"
+                android:src="@drawable/sair"
+                android:background="@android:color/transparent"
+                android:scaleType="fitCenter"
+                android:layout_width="28dp"
+                android:layout_height="28dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sair"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                android:layout_marginTop="4dp"
+                android:gravity="center" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:background="@drawable/bg_button_primary">
+
+        <TextView android:id="@+id/tvWelcome"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Olá, Aluno 👋"
+            android:textColor="@color/white"
+            android:textSize="22sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/tvMedia"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Média: -"
+            android:textColor="#E0E7FF"
+            android:textSize="14sp" android:layout_marginTop="4dp"/>
+
+    </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Notas por disciplina"
+            android:textColor="@color/text"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginTop="22dp"
+            android:layout_marginBottom="10dp"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvNotas"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:padding="16dp"
+            android:clipToPadding="false"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Atividades"
+            android:textColor="@color/text"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginTop="22dp"
+            android:layout_marginBottom="10dp"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvAtividades"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:padding="16dp"
+            android:clipToPadding="false"/>
+
+
+
+
+    <!-- Rodapé Admin  -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:background="@color/primary">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <!-- Visão Geral -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="4dp">
+
+                <ImageButton
+                    android:id="@+id/btMenu"
+                    android:src="@drawable/menu"
+                    android:background="@android:color/transparent"
+                    android:scaleType="fitCenter"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Menu Principal"
+                    android:textSize="10sp"
+                    android:textColor="@color/white"
+                    android:layout_marginTop="4dp"
+                    android:gravity="center" />
+            </LinearLayout>
+
+            <!-- Usuários -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="4dp">
+
+                <ImageButton
+                    android:id="@+id/btUsuarios"
+                    android:src="@drawable/usuarios"
+                    android:background="@android:color/transparent"
+                    android:scaleType="fitCenter"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Usuários"
+                    android:textSize="11sp"
+                    android:textColor="@color/white"
+                    android:layout_marginTop="4dp"
+                    android:gravity="center" />
+            </LinearLayout>
+
+            <!-- Turmas -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="4dp">
+
+                <ImageButton
+                    android:id="@+id/btTurma"
+                    android:src="@drawable/turma"
+                    android:background="@android:color/transparent"
+                    android:scaleType="fitCenter"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Turmas"
+                    android:textSize="11sp"
+                    android:textColor="@color/white"
+                    android:layout_marginTop="4dp"
+                    android:gravity="center" />
+            </LinearLayout>
+
+            <!-- Disciplinas -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="4dp">
+
+                <ImageButton
+                    android:id="@+id/btDisciplina"
+                    android:src="@drawable/disciplina"
+                    android:background="@android:color/transparent"
+                    android:scaleType="fitCenter"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Disciplinas"
+                    android:textSize="11sp"
+                    android:textColor="@color/white"
+                    android:layout_marginTop="4dp"
+                    android:gravity="center" />
+            </LinearLayout>
+
+            <!-- Calendário -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="4dp">
+
+
+                <ImageButton
+                    android:id="@+id/btCalendario"
+                    android:src="@drawable/ic_calendario"
+                    android:background="@android:color/transparent"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Calendário"
+                    android:textSize="11sp"
+                    android:textColor="@color/white"
+                    android:layout_marginTop="4dp"
+                    android:gravity="center" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+</LinearLayout>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!--<androidx.coordinatorlayout.widget.CoordinatorLayout-->
+<!--    xmlns:android="http://schemas.android.com/apk/res/android"-->
+<!--    xmlns:app="http://schemas.android.com/apk/res-auto"-->
+<!--    android:layout_width="match_parent" -->
+<!--    android:layout_height="match_parent"-->
+<!--    android:background="@color/bg">-->
+<!--    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout-->
+<!--        android:id="@+id/swipe"-->
+<!--        android:layout_width="match_parent" -->
+<!--        android:layout_height="match_parent"-->
+<!--        app:layout_behavior="@string/appbar_scrolling_view_behavior">-->
+
+<!--        <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">-->
+<!--            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"-->
+<!--                android:orientation="vertical" android:padding="16dp">-->
+
+<!--                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"-->
+<!--                    android:orientation="vertical"-->
+<!--                    android:padding="24dp"-->
+<!--                    android:background="@drawable/bg_button_primary">-->
+<!--                    <TextView android:id="@+id/tvWelcome"-->
+<!--                        android:layout_width="wrap_content" android:layout_height="wrap_content"-->
+<!--                        android:text="Olá, Aluno 👋"-->
+<!--                        android:textColor="@color/white"-->
+<!--                        android:textSize="22sp" android:textStyle="bold"/>-->
+<!--                    <TextView android:id="@+id/tvMedia"-->
+<!--                        android:layout_width="wrap_content" android:layout_height="wrap_content"-->
+<!--                        android:text="Média: -"-->
+<!--                        android:textColor="#E0E7FF"-->
+<!--                        android:textSize="14sp" android:layout_marginTop="4dp"/>-->
+<!--                </LinearLayout>-->
+
+<!--                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"-->
+<!--                    android:text="Notas por disciplina"-->
+<!--                    android:textColor="@color/text"-->
+<!--                    android:textSize="16sp" android:textStyle="bold"-->
+<!--                    android:layout_marginTop="22dp" android:layout_marginBottom="10dp"/>-->
+
+<!--                <androidx.recyclerview.widget.RecyclerView-->
+<!--                    android:id="@+id/rvNotas"-->
+<!--                    android:layout_width="match_parent" android:layout_height="wrap_content"-->
+<!--                    android:background="@drawable/bg_card" android:padding="8dp"/>-->
+
+<!--                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"-->
+<!--                    android:text="Atividades"-->
+<!--                    android:textColor="@color/text"-->
+<!--                    android:textSize="16sp" android:textStyle="bold"-->
+<!--                    android:layout_marginTop="22dp" android:layout_marginBottom="10dp"/>-->
+
+<!--                <androidx.recyclerview.widget.RecyclerView-->
+<!--                    android:id="@+id/rvAtividades"-->
+<!--                    android:layout_width="match_parent" android:layout_height="wrap_content"-->
+<!--                    android:background="@drawable/bg_card" android:padding="8dp"-->
+<!--                    android:layout_marginBottom="80dp"/>-->
+<!--            </LinearLayout>-->
+<!--        </ScrollView>-->
+<!--    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>-->
+
+<!--    <com.google.android.material.floatingactionbutton.FloatingActionButton-->
+<!--        android:id="@+id/fabChat"-->
+<!--        android:layout_width="wrap_content" android:layout_height="wrap_content"-->
+<!--        android:layout_gravity="bottom|end"-->
+<!--        android:layout_margin="20dp"-->
+<!--        android:src="@android:drawable/ic_dialog_email"-->
+<!--        app:backgroundTint="@color/primary"-->
+<!--        app:tint="@color/white"/>-->
+
+<!--</androidx.coordinatorlayout.widget.CoordinatorLayout>-->
